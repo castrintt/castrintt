@@ -65,17 +65,6 @@ Over the past **6+ years**, I have helped engineering teams turn complex, regula
 
 </details>
 
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=castrintt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=castrintt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
-
----
-
 ### 🤝 Let's Connect
 
 If you're building complex SaaS products, scaling multi-tenant architectures, or want to exchange ideas on pragmatic software engineering and AppSec, feel free to reach out:
